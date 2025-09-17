@@ -1,0 +1,18 @@
+# Virtual Environment
+.venv/
+venv/
+
+# PyCharm files
+.idea/
+
+# Data files (Do not upload large data files to Git)
+forex_data_polygon/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# API Key - Example file
+# You should never commit your actual API key.
+# We will create a config_example.py file instead.
+config.py
